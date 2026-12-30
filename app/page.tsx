@@ -1,8 +1,10 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Architecture } from "@/components/architecture";
 import { ArrowIcon, ArrowRightIcon, DownloadIcon, GitHubIcon, LinkedInIcon, MailIcon, PinIcon } from "@/components/icons";
 import { Reveal } from "@/components/reveal";
 import { Rich } from "@/components/rich";
+import photo from "@/public/hajra-ashraf.jpg";
 import {
   about,
   currently,
@@ -55,6 +57,15 @@ export default function Home() {
         <div className="grid-bg pointer-events-none absolute inset-0 opacity-60" />
         <div className="relative mx-auto grid max-w-5xl gap-12 px-5 pb-20 pt-16 sm:pt-24 lg:grid-cols-[1.4fr_1fr] lg:items-end">
           <div>
+            <Image
+              src={photo}
+              alt={`Portrait of ${profile.name}`}
+              placeholder="blur"
+              loading="eager"
+              fetchPriority="high"
+              sizes="128px"
+              className="mb-6 size-28 rounded-full object-cover object-[50%_28%] ring-2 ring-accent ring-offset-4 ring-offset-bg sm:size-32"
+            />
             <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface/70 px-3 py-1 text-xs text-muted">
               <span className="relative flex size-2">
                 <span className="absolute inline-flex size-full animate-ping rounded-full bg-accent opacity-60 motion-reduce:animate-none" />

@@ -20,12 +20,12 @@ export const profile = {
 export const currently = {
   title: "Software Developer",
   company: "E-Yantra Ventures",
-  text: "Building AgentIQ, a multi-tenant AI sales-intelligence platform: LangGraph agents, CRM connectors and event-driven workers on AWS.",
+  text: "Working on a multi-tenant, agentic AI sales-intelligence platform, and on an AI attendance tracker built in Java.",
 };
 
 export const highlights = [
   { value: "10x", label: "throughput gain from query fixes and two-level caching" },
-  { value: "49", label: "cross-organization isolation tests guarding tenant data" },
+  { value: "7", label: "Spring Boot microservices containerized and shipped" },
   { value: "0.96", label: "retrieval MRR on my voice agent's RAG eval" },
 ];
 
@@ -54,7 +54,7 @@ export const experience: Job[] = [
     company: "E-Yantra Ventures Limited",
     period: "Aug 2026 – Present",
     intro:
-      "Backend engineer on the core team building **AgentIQ**, a multi-tenant AI sales-intelligence platform that answers CRM questions in chat and runs scheduled signals, monitors and reports. It launched in public beta in December 2026, with 410+ merged PRs, 700+ API endpoints and 5,000+ automated tests.",
+      "Backend engineer working in Java and Python. On the core team building **AgentIQ**, a multi-tenant AI sales-intelligence platform that answers CRM questions in chat and runs scheduled signals, monitors and reports. It launched in public beta in December 2026, with 410+ merged PRs, 700+ API endpoints and 5,000+ automated tests.",
     groups: [
       {
         title: "What I owned",
@@ -75,8 +75,15 @@ export const experience: Job[] = [
           "**Security and operations:** per-tenant key encryption, PII masking, credit metering, alerting, backups with restore drills and deploy runbooks for launch.",
         ],
       },
+      {
+        title: "AI attendance tracker",
+        bullets: [
+          "Built an **AI-powered attendance tracker**, working on both the **Java backend** and the **deep-learning** side.",
+          "Frames captured from entrance video go to a **deep-learning model that identifies each person entering**. The backend records their entry and exit times and **emails every employee their attendance**.",
+        ],
+      },
     ],
-    stack: ["Python", "FastAPI", "PostgreSQL", "Redis", "LangGraph", "LiteLLM", "MCP", "Milvus", "AWS SQS/SNS", "EventBridge"],
+    stack: ["Java", "Python", "FastAPI", "PostgreSQL", "Redis", "LangGraph", "LiteLLM", "MCP", "Milvus", "AWS SQS/SNS", "Deep learning", "Computer vision"],
   },
   {
     role: "Software Engineer",
@@ -233,8 +240,8 @@ export const education = [
     period: "2020 – 2023",
     score: "CGPA 8.9/10",
   },
-  { degree: "Senior Secondary (Class XII)", school: "", period: "2020", score: "" },
-  { degree: "Secondary (Class X)", school: "", period: "2018", score: "" },
+  { degree: "Senior Secondary (Class XII)", school: "", period: "2020", score: "92%" },
+  { degree: "Secondary (Class X)", school: "", period: "2018", score: "95.2%" },
 ];
 
 export const leadership = [
