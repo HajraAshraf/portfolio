@@ -54,7 +54,7 @@ export const experience: Job[] = [
     company: "E-Yantra Ventures Limited",
     period: "Aug 2026 – Present",
     intro:
-      "Backend engineer working in Java and Python. On the core team building **AgentIQ**, a multi-tenant AI sales-intelligence platform that answers CRM questions in chat and runs scheduled signals, monitors and reports. It launched in public beta in December 2026, with 410+ merged PRs, 700+ API endpoints and 5,000+ automated tests.",
+      "Backend engineer working in Java and Python. On the core team building a **multi-tenant, agentic AI sales-intelligence platform** that answers CRM questions in chat and runs scheduled signals, monitors and reports. It launched in public beta in December 2026, with 410+ merged PRs, 700+ API endpoints and 5,000+ automated tests.",
     groups: [
       {
         title: "What I owned",
