@@ -25,7 +25,7 @@ export const currently = {
 
 export const highlights = [
   { value: "10x", label: "throughput gain from query fixes and two-level caching" },
-  { value: "57", label: "cross-organization isolation tests guarding tenant data" },
+  { value: "49", label: "cross-organization isolation tests guarding tenant data" },
   { value: "0.96", label: "retrieval MRR on my voice agent's RAG eval" },
 ];
 
@@ -59,8 +59,8 @@ export const experience: Job[] = [
       {
         title: "What I owned",
         bullets: [
-          "**Cross-organization data-isolation suite:** 57 tests across 10 surfaces, including APIs, agent runs, MCP calls, vector search, caches, background jobs and logs. It found **7 tenant-isolation gaps, including a high-severity IDOR** exposing other organizations' conversations, and now blocks the deploy in CI.",
-          "**Append-only audit log** of every agent tool call, email send and config, auth, membership and connection change, with sensitive-data masking, an org-scoped admin API and automated retention.",
+          "**Strengthened multi-tenant security** with a 49-test cross-organization isolation suite spanning APIs, agent runs, MCP connectors, vector search, caches and background jobs, and **documented 9 isolation gaps**.",
+          "**Designed an append-only audit log** covering agent tool calls, emails, authentication and configuration changes, with sensitive-data masking, organization-scoped query APIs and automated retention.",
           "**Event-driven CRM outcomes pipeline** on AWS SQS and PostgreSQL, coordinating workers with `SKIP LOCKED` row locking and run leases: weekly and monthly pipeline snapshots, deal-outcome tracking, a scorecard API and **CRM hygiene score v2**, all driven by data definitions so a new outcome needs no code change.",
           "**Value and ROI service:** measured usage, labelled time-saved estimates and observed outcomes such as revived deals, per organization and across organizations, with CSV export.",
           "**More reliable agent answers:** LLM quota, MCP connection and tool failures now surface as structured API errors instead of empty replies, and CRM answers end with per-stage deal totals computed from tool results, not model output.",
@@ -210,10 +210,14 @@ export const skills: { area: string; items: string[] }[] = [
     items: ["LangGraph", "LLM agents", "LiteLLM", "LlamaIndex", "RAG", "MCP", "Tool calling", "Multi-LLM routing", "Prompt engineering", "Streaming responses", "LiveKit voice agents"],
   },
   { area: "Vector search", items: ["Milvus", "pgvector", "Embeddings", "Semantic search", "Hybrid search"] },
-  { area: "Data and caching", items: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Caffeine", "Query optimization", "Connection pooling"] },
+  { area: "Data and caching", items: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Caffeine", "Database design", "Query optimization", "Connection pooling"] },
   { area: "Distributed systems", items: ["Apache Kafka", "AWS SQS", "AWS SNS", "EventBridge", "Netflix Eureka", "API Gateway", "Resilience4j"] },
-  { area: "Cloud and DevOps", items: ["AWS S3", "CodeBuild", "CodeDeploy", "Docker", "Kubernetes", "Jenkins", "Git", "Vercel"] },
-  { area: "Testing and observability", items: ["JUnit", "Mockito", "Pytest", "OpenTelemetry", "Prometheus", "Grafana"] },
+  { area: "Cloud and DevOps", items: ["AWS S3", "CodeBuild", "CodeDeploy", "Docker", "Kubernetes", "Jenkins", "Git", "GitHub", "Vercel"] },
+  { area: "Testing and observability", items: ["JUnit", "Mockito", "Pytest", "OpenTelemetry", "Prometheus", "Grafana", "Logging"] },
+  {
+    area: "Core computer science",
+    items: ["Data structures and algorithms", "OOP", "Collections Framework", "Multithreading", "Exception handling", "Java 8 features", "Stream API", "CompletableFuture"],
+  },
 ];
 
 export const education = [
